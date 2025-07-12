@@ -25,6 +25,5 @@ jobs:
       - name: Run deployment script
         run: |
           ssh -o StrictHostKeyChecking=no ubuntu@${{ secrets.AWS_EC2_IP }} "
-            cd ~/quiz_gen_ai &&
-            sudo ./deploy.sh
+            sudo ~/quiz_gen_ai/deploy.sh
           "
