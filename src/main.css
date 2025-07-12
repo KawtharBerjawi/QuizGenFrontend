@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Roboto Mono';
+    src: url('/fonts/RobotoMono-VariableFont_wght.ttf');
+}
+
+html {
+    box-sizing: border-box;
+
+    * {
+        margin: 0;
+        box-shadow: none !important;
+        font-weight: 500 !important;
+        font-family: 'roboto mono' !important;
+    }
+
+    button {
+        text-transform: none !important;
+    }
+}
