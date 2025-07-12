@@ -10,6 +10,7 @@ html {
         margin: 0;
         box-shadow: none !important;
         font-weight: 500 !important;
+        border-radius: 0 !important;
         font-family: 'roboto mono' !important;
     }
 
