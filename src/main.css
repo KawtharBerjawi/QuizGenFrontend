@@ -5,6 +5,7 @@
 
 html {
     box-sizing: border-box;
+    background-color: #F0F0F0;
 
     * {
         margin: 0;
